@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CSS Challenge — Focused Flexbox, CSS Grid, and CSS Animation mini-exercises built with pure HTML5 and CSS3."
+    />
+    <title>CSS Challenge — Flexbox, Grid &amp; Animations</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/flexbox.css" />
+    <link rel="stylesheet" href="css/grid.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">CSS</span>
+          <span>CSS Challenge</span>
+        </a>
+        <nav aria-label="Challenge navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link is-active" aria-current="page">Overview</a></li>
+            <li><a href="flexbox-cards.html" class="nav-link">Flexbox</a></li>
+            <li><a href="grid-dashboard.html" class="nav-link">Grid</a></li>
+            <li><a href="animations.html" class="nav-link">Animations</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-intro">
+        <div class="container">
+          <span class="eyebrow">WeIntern Week 1 · CSS Challenge</span>
+          <h1 class="page-title">CSS Layout &amp; Animation Challenge</h1>
+          <p class="page-lead">
+            Three focused mini-exercises built with pure CSS3 demonstrating one-dimensional Flexbox
+            layouts, two-dimensional CSS Grid dashboards, and subtle purposeful UI animations — zero
+            JavaScript required.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="hub-grid">
+            <a href="flexbox-cards.html" class="hub-card">
+              <span class="hub-num">Challenge 01</span>
+              <h2>Flexbox Card Row</h2>
+              <p>
+                Responsive 3-card row using <code>justify-content</code>, <code>align-items</code>,
+                <code>gap</code>, and flexible widths. Stacks vertically at 768px and below with
+                hover interaction feedback.
+              </p>
+              <span class="hub-meta">
+                <span>css/flexbox.css</span>
+                <span>Open &rarr;</span>
+              </span>
+            </a>
+
+            <a href="grid-dashboard.html" class="hub-card">
+              <span class="hub-num">Challenge 02</span>
+              <h2>CSS Grid Dashboard</h2>
+              <p>
+                Two-dimensional analytics dashboard and gallery featuring 6+ responsive items with
+                <code>repeat()</code>, <code>minmax()</code>, column spans, and breakpoint
+                rearrangement.
+              </p>
+              <span class="hub-meta">
+                <span>css/grid.css</span>
+                <span>Open &rarr;</span>
+              </span>
+            </a>
+
+            <a href="animations.html" class="hub-card">
+              <span class="hub-num">Challenge 03</span>
+              <h2>CSS Animations</h2>
+              <p>
+                Subtle UI motion suite showcasing button hover sweeps, loading spinners, staggered
+                fade-in reveals, card lift effects, and animated nav underlines using
+                <code>transition</code>, <code>transform</code>, and <code>@keyframes</code>.
+              </p>
+              <span class="hub-meta">
+                <span>css/animations.css</span>
+                <span>Open &rarr;</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Quick Preview -->
+      <section class="section">
+        <div class="container">
+          <header class="section-header">
+            <div>
+              <h2 class="section-title">01. Flexbox Preview</h2>
+              <p class="section-desc">3 equal-height cards on desktop, stacking vertically on mobile.</p>
+            </div>
+            <a href="flexbox-cards.html" class="pill-link">Standalone Page &rarr;</a>
+          </header>
+
+          <div class="flex-card-row">
+            <article class="flex-card">
+              <div class="flex-card-top">
+                <span class="flex-card-badge">Layout</span>
+                <h3 class="flex-card-title">Clean Alignment</h3>
+                <p class="flex-card-text">Equal-height columns driven by <code>align-items: stretch</code> and flexible basis sizing.</p>
+              </div>
+              <div class="flex-card-footer">
+                <span class="flex-avatar" aria-hidden="true">01</span>
+                <div class="flex-author-info">
+                  <span class="flex-author-name">Flex Container</span>
+                  <span class="flex-author-role">justify-content + gap</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="flex-card">
+              <div class="flex-card-top">
+                <span class="flex-card-badge flex-card-badge--emerald">Responsive</span>
+                <h3 class="flex-card-title">Mobile Stacking</h3>
+                <p class="flex-card-text">Switches smoothly to <code>flex-direction: column</code> at 768px and below with zero overflow.</p>
+              </div>
+              <div class="flex-card-footer">
+                <span class="flex-avatar" aria-hidden="true">02</span>
+                <div class="flex-author-info">
+                  <span class="flex-author-name">Breakpoint Flow</span>
+                  <span class="flex-author-role">Desktop &rarr; Mobile</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="flex-card">
+              <div class="flex-card-top">
+                <span class="flex-card-badge flex-card-badge--amber">Feedback</span>
+                <h3 class="flex-card-title">Subtle Hover</h3>
+                <p class="flex-card-text">Soft vertical lift and shadow shift provide crisp interactive feedback on pointer hover.</p>
+              </div>
+              <div class="flex-card-footer">
+                <span class="flex-avatar" aria-hidden="true">03</span>
+                <div class="flex-author-info">
+                  <span class="flex-author-name">GPU Transform</span>
+                  <span class="flex-author-role">translateY + shadow</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Built by <strong>Astik Pawar</strong> · WeIntern Pvt Ltd Week 1</p>
+        <p>
+          <a href="flexbox-cards.html">Flexbox</a> ·
+          <a href="grid-dashboard.html">Grid</a> ·
+          <a href="animations.html">Animations</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

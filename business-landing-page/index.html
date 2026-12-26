@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Steam & Stone — Specialty coffee roastery, artisan bakery, and neighborhood café in Koregaon Park, Pune. Fresh small-batch roasts, sourdough kitchen, and table reservations."
+    />
+    <title>Steam &amp; Stone — Specialty Coffee Roastery &amp; Café</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="#home" class="brand" aria-label="Steam and Stone Home">
+          <img src="assets/icons/favicon.svg" alt="" class="brand-icon" width="38" height="38" />
+          <span>Steam &amp; Stone</span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="#home" class="nav-link is-active">Home</a></li>
+            <li><a href="#services" class="nav-link">Offerings</a></li>
+            <li><a href="#menu" class="nav-link">Menu</a></li>
+            <li><a href="#about" class="nav-link">Story</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+          <a href="#contact" class="btn btn-primary btn-sm">Reserve a Table</a>
+        </nav>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <svg class="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#services" class="nav-link">Offerings</a>
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#about" class="nav-link">Story</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a href="#contact" class="btn btn-primary btn-block">Reserve a Table</a>
+    </nav>
+
+    <main id="main-content">
+      <!-- Hero Section (Above the Fold) -->
+      <section id="home" class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="eyebrow">Koregaon Park · Pune</span>
+            <h1 class="hero-title">
+              Small-batch coffee, <em>warm mornings</em> &amp; slow craft.
+            </h1>
+            <p class="hero-lead">
+              Skip bitter chain espresso. We roast ethically sourced Indian single-origin beans
+              every week and pair them with flaky sourdough bakes in a sunlit neighborhood café.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary">
+                Reserve a Table
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a href="#menu" class="btn btn-outline">Explore Menu</a>
+            </div>
+            <div class="hero-meta">
+              <span class="hero-meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                Open Daily · 7:30 AM – 10:30 PM
+              </span>
+              <span class="hero-meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Lane 6, Koregaon Park
+              </span>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="hero-image-frame">
+              <img
+                src="assets/images/hero-cafe.jpg"
+                alt="Freshly brewed pour-over coffee and latte art served on a warm walnut counter at Steam and Stone"
+                width="800"
+                height="600"
+              />
+            </div>
+            <div class="hero-floating-card">
+              <div>
+                <span class="floating-label">This Week's Roast</span>
+                <span class="floating-value">Chikmagalur Honey Sun-Dried</span>
+              </div>
+              <a href="#menu" class="btn btn-dark btn-sm">Taste It</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Highlights Strip -->
+      <section class="highlights-strip" aria-label="Steam and Stone highlights">
+        <div class="container highlights-grid">
+          <div>
+            <span class="highlight-value">4.9 ★</span>
+            <span class="highlight-label">Rated by 1,200+ Guests</span>
+          </div>
+          <div>
+            <span class="highlight-value">72 hrs</span>
+            <span class="highlight-label">Roast-to-Cup Freshness</span>
+          </div>
+          <div>
+            <span class="highlight-value">100%</span>
+            <span class="highlight-label">Single-Origin Arabica</span>
+          </div>
+          <div>
+            <span class="highlight-value">Daily</span>
+            <span class="highlight-label">In-House Sourdough Bakes</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services / Offerings Section (6 Cards) -->
+      <section id="services" class="section reveal">
+        <div class="container">
+          <header class="section-header">
+            <span class="eyebrow">What We Offer</span>
+            <h2 class="section-title">More than your morning cup</h2>
+            <p class="section-subtitle">
+              Every detail at Steam &amp; Stone is crafted for unhurried conversations, focused
+              work sessions, and genuinely memorable flavors.
+            </p>
+          </header>
+
+          <div class="services-grid">
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                  <line x1="6" y1="1" x2="6" y2="4"></line>
+                  <line x1="10" y1="1" x2="10" y2="4"></line>
+                  <line x1="14" y1="1" x2="14" y2="4"></line>
+                </svg>
+              </div>
+              <h3 class="service-title">Specialty Espresso Bar</h3>
+              <p class="service-desc">
+                Dialed-in flat whites, cortados, and seasonal signatures brewed with precision on
+                our dual-boiler espresso bar.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                </svg>
+              </div>
+              <h3 class="service-title">Slow Pour-Over Brews</h3>
+              <p class="service-desc">
+                Single-origin V60 and Chemex pours highlighting floral, citrus, and toasted-nut
+                tasting notes from Indian estates.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="M8 15c2-1 6-1 8 0"></path>
+                  <path d="M9 9h.01M15 9h.01"></path>
+                </svg>
+              </div>
+              <h3 class="service-title">Artisan Bakery &amp; Kitchen</h3>
+              <p class="service-desc">
+                Fresh butter croissants, cardamom buns, and sourdough tartines baked each morning
+                before doors open at 7:30 AM.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+              </div>
+              <h3 class="service-title">Table Reservations</h3>
+              <p class="service-desc">
+                Reserve sunny patio tables or cozy indoor booths ahead of time for weekend brunches,
+                team catch-ups, or date nights.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+              </div>
+              <h3 class="service-title">Whole Bean Subscriptions</h3>
+              <p class="service-desc">
+                Take our small-batch roasts home — ground to order for espresso, French press,
+                Moka pot, or pour-over brewing.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <h3 class="service-title">Weekend Brewing Workshops</h3>
+              <p class="service-desc">
+                Hands-on Saturday cupping and home-brewing sessions led by our head roaster for
+                curious beginners and coffee lovers.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Signature Menu Highlights -->
+      <section id="menu" class="section section--oat reveal">
+        <div class="container menu-layout">
+          <div class="showcase-image">
+            <img
+              src="assets/images/signature-coffee.jpg"
+              alt="Iced caramel latte, espresso, butter croissant, and sourdough avocado tartine on a sunlit cafe table"
+              width="800"
+              height="600"
+            />
+          </div>
+
+          <div>
+            <header class="section-header section-header--left">
+              <span class="eyebrow">Guest Favorites</span>
+              <h2 class="section-title">Signature Menu Highlights</h2>
+              <p class="section-subtitle">
+                Seasonal drinks and fresh morning plates crafted with local dairy, estate coffee,
+                and slow-fermented sourdough.
+              </p>
+            </header>
+
+            <div class="menu-list">
+              <article class="menu-item">
+                <img
+                  src="assets/images/menu-flat-white.jpg"
+                  alt="House Velvet Flat White with rosetta latte art in a white ceramic cup on a wooden table"
+                  class="menu-item-thumb"
+                  width="240"
+                  height="240"
+                  loading="lazy"
+                />
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">House Velvet Flat White</h3>
+                  <p class="menu-item-note">Double ristretto with silky micro-foam · Chikmagalur roast</p>
+                </div>
+                <span class="menu-item-price">&#8377;240</span>
+              </article>
+
+              <article class="menu-item">
+                <img
+                  src="assets/images/menu-caramel-latte.jpg"
+                  alt="Smoked Sea-Salt Caramel Latte with caramel swirl latte art in a glass cup"
+                  class="menu-item-thumb"
+                  width="240"
+                  height="240"
+                  loading="lazy"
+                />
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Smoked Sea-Salt Caramel Latte</h3>
+                  <p class="menu-item-note">Iced or hot · house-made burnt sugar caramel &amp; espresso</p>
+                </div>
+                <span class="menu-item-price">&#8377;290</span>
+              </article>
+
+              <article class="menu-item">
+                <img
+                  src="assets/images/menu-pour-over.jpg"
+                  alt="Barista pouring hot water from a gooseneck kettle into a V60 pour-over coffee dripper"
+                  class="menu-item-thumb"
+                  width="240"
+                  height="240"
+                  loading="lazy"
+                />
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Estate Pour-Over (V60)</h3>
+                  <p class="menu-item-note">Rotating single origin · notes of jasmine, orange peel &amp; cocoa</p>
+                </div>
+                <span class="menu-item-price">&#8377;260</span>
+              </article>
+
+              <article class="menu-item">
+                <img
+                  src="assets/images/menu-butter-croissant.jpg"
+                  alt="Golden flaky butter croissants stacked on a ceramic plate"
+                  class="menu-item-thumb"
+                  width="240"
+                  height="240"
+                  loading="lazy"
+                />
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Cultured Butter Croissant</h3>
+                  <p class="menu-item-note">27-layer laminated pastry baked crisp every morning</p>
+                </div>
+                <span class="menu-item-price">&#8377;185</span>
+              </article>
+
+              <article class="menu-item">
+                <img
+                  src="assets/images/menu-avocado-tartine.jpg"
+                  alt="Avocado and chili sourdough tartine on a rustic wooden board with an olive oil drizzle"
+                  class="menu-item-thumb"
+                  width="240"
+                  height="240"
+                  loading="lazy"
+                />
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Avocado &amp; Chili Sourdough Tartine</h3>
+                  <p class="menu-item-note">Country loaf, smashed Hass avocado, pickled shallots &amp; sesame</p>
+                </div>
+                <span class="menu-item-price">&#8377;360</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Our Roastery Story -->
+      <section id="about" class="section reveal">
+        <div class="container about-grid">
+          <div>
+            <header class="section-header section-header--left">
+              <span class="eyebrow">Our Story</span>
+              <h2 class="section-title">Born from a love of honest coffee</h2>
+              <p class="section-subtitle">
+                We started Steam &amp; Stone to give Pune a calm neighborhood space where farm-fresh
+                Indian coffee is roasted thoughtfully and served with genuine warmth.
+              </p>
+            </header>
+
+            <ul class="story-points">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Direct-trade green beans sourced from Chikmagalur, Coorg, and Araku Valley farms.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Roasted in small 10 kg batches every Tuesday and Friday for peak aroma.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Fast Wi-Fi, quiet power-equipped booths, and plant-based oat or almond milk options.</span>
+              </li>
+            </ul>
+
+            <div class="hours-card" aria-label="Opening hours">
+              <div class="hours-row">
+                <span>Monday – Friday</span>
+                <strong>7:30 AM – 10:30 PM</strong>
+              </div>
+              <div class="hours-row">
+                <span>Saturday – Sunday</span>
+                <strong>8:00 AM – 11:30 PM</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-image">
+            <img
+              src="assets/images/about-roastery.jpg"
+              alt="Sunlit interior of Steam and Stone cafe with oak tables, indoor plants, and brass pendant lights"
+              width="800"
+              height="600"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Guest Testimonials (Trust) -->
+      <section class="section section--oat reveal" aria-label="Guest reviews">
+        <div class="container">
+          <header class="section-header">
+            <span class="eyebrow">Guest Love</span>
+            <h2 class="section-title">What Pune mornings say about us</h2>
+            <p class="section-subtitle">
+              Loved by remote workers, weekend brunch regulars, and specialty coffee nerds alike.
+            </p>
+          </header>
+
+          <div class="testimonials-grid">
+            <article class="testimonial-card">
+              <div>
+                <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="testimonial-quote">
+                  &ldquo;Hands down the smoothest flat white in Koregaon Park. The warm sunlight and
+                  calm acoustic playlist make it my favorite Saturday ritual.&rdquo;
+                </p>
+              </div>
+              <div class="testimonial-author">
+                <span class="author-avatar" aria-hidden="true">AS</span>
+                <div>
+                  <span class="author-name">Aarav Sawant</span>
+                  <span class="author-role">Regular Guest · Pune</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div>
+                <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="testimonial-quote">
+                  &ldquo;Their laminated butter croissants arrive warm at 8 AM, and the V60 pour-over
+                  notes are consistently bright and balanced. Worth every visit.&rdquo;
+                </p>
+              </div>
+              <div class="testimonial-author">
+                <span class="author-avatar" aria-hidden="true">SK</span>
+                <div>
+                  <span class="author-name">Sneha Kulkarni</span>
+                  <span class="author-role">Food Photographer</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div>
+                <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="testimonial-quote">
+                  &ldquo;Attended their Saturday brewing workshop and bought a monthly bean
+                  subscription right after. The baristas genuinely love what they craft.&rdquo;
+                </p>
+              </div>
+              <div class="testimonial-author">
+                <span class="author-avatar" aria-hidden="true">RM</span>
+                <div>
+                  <span class="author-name">Rishi Malhotra</span>
+                  <span class="author-role">Bean Subscriber</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mid-Page CTA Banner -->
+      <section class="section reveal" aria-label="Order or visit call to action">
+        <div class="container">
+          <div class="cta-banner">
+            <div>
+              <span class="eyebrow eyebrow--light">Saturday Cupping Club</span>
+              <h2>Join this weekend's tasting session</h2>
+              <p>Limited to 12 seats · Learn pour-over basics and taste 4 fresh single-origin roasts.</p>
+            </div>
+            <div class="cta-actions">
+              <a href="#contact" class="btn btn-primary">Save Your Spot</a>
+              <a href="#menu" class="btn btn-outline-light">View Full Highlights</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact & Table Reservation Section -->
+      <section id="contact" class="section section--oat reveal">
+        <div class="container contact-grid">
+          <div>
+            <header class="section-header section-header--left">
+              <span class="eyebrow">Visit or Reserve</span>
+              <h2 class="section-title">Book your table</h2>
+              <p class="section-subtitle">
+                Walk-ins are always welcome. Reserve ahead for weekend brunches, group tables, or
+                brewing workshops.
+              </p>
+            </header>
+
+            <div class="contact-cards">
+              <div class="contact-card">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <span>
+                  <span class="contact-label">Address</span>
+                  <span class="contact-value">Shop 4, Lane 6, Koregaon Park, Pune 411001</span>
+                </span>
+              </div>
+
+              <a href="tel:+919876543210" class="contact-card">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <span>
+                  <span class="contact-label">Phone</span>
+                  <span class="contact-value">+91 98765 43210</span>
+                </span>
+              </a>
+
+              <a href="mailto:hello@steamandstone.in" class="contact-card">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </span>
+                <span>
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value">hello@steamandstone.in</span>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <h3 class="form-title">Reservation &amp; Inquiry Form</h3>
+            <p class="form-intro">Send us your preferred time or question — we reply within a couple of hours.</p>
+
+            <form id="reservation-form" class="booking-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="guest-name" class="form-label">Full Name *</label>
+                  <input
+                    id="guest-name"
+                    name="guest-name"
+                    type="text"
+                    class="form-control"
+                    placeholder="Tanvi Deshpande"
+                    required
+                    minlength="2"
+                  />
+                  <span id="error-name" class="field-error" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="guest-email" class="form-label">Email Address *</label>
+                  <input
+                    id="guest-email"
+                    name="guest-email"
+                    type="email"
+                    class="form-control"
+                    placeholder="tanvi@example.com"
+                    required
+                  />
+                  <span id="error-email" class="field-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="guest-phone" class="form-label">Phone Number (Optional)</label>
+                  <input
+                    id="guest-phone"
+                    name="guest-phone"
+                    type="tel"
+                    class="form-control"
+                    placeholder="+91 98765 43210"
+                  />
+                  <span id="error-phone" class="field-error" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="guest-count" class="form-label">Booking Type</label>
+                  <select id="guest-count" name="guest-count" class="form-control">
+                    <option value="a table for 2">Table for 2 Guests</option>
+                    <option value="a table for 4">Table for 4 Guests</option>
+                    <option value="a group table (6+)">Group Table (6+ Guests)</option>
+                    <option value="Saturday Brewing Workshop">Saturday Brewing Workshop</option>
+                    <option value="Whole Bean Subscription">Whole Bean Subscription</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="guest-message" class="form-label">Message / Preferred Date &amp; Time *</label>
+                <textarea
+                  id="guest-message"
+                  name="guest-message"
+                  class="form-control"
+                  placeholder="Saturday 10:30 AM, outdoor patio table if available..."
+                  required
+                  minlength="8"
+                ></textarea>
+                <span id="error-message" class="field-error" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">Confirm Request</button>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="#home" class="brand footer-brand">
+              <img src="assets/icons/favicon.svg" alt="" class="brand-icon" width="38" height="38" />
+              <span>Steam &amp; Stone</span>
+            </a>
+            <p class="footer-desc">
+              Neighborhood specialty coffee roastery and sourdough bakery in Koregaon Park, Pune.
+              Roasted fresh every week.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Explore</h3>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#services">Offerings</a></li>
+              <li><a href="#menu">Signature Menu</a></li>
+              <li><a href="#about">Our Story</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Hours</h3>
+            <ul class="footer-links">
+              <li>Mon – Fri: 7:30 AM – 10:30 PM</li>
+              <li>Sat – Sun: 8:00 AM – 11:30 PM</li>
+              <li>Fresh Bakes: 7:30 AM Daily</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Visit Us</h3>
+            <ul class="footer-links">
+              <li>Lane 6, Koregaon Park, Pune</li>
+              <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+              <li><a href="mailto:hello@steamandstone.in">hello@steamandstone.in</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span data-year>2026</span> Steam &amp; Stone Café. Fictional brand built for WeIntern Week 1.</p>
+          <p>Designed &amp; developed by Astik Pawar.</p>
+        </div>
+      </div>
+    </footer>
+
+    <button type="button" class="back-to-top" aria-label="Scroll back to top" title="Back to top">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

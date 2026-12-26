@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Flexbox Layout Challenge — Responsive 3-card testimonial and feature row built with pure CSS Flexbox."
+    />
+    <title>Flexbox Challenge — CSS Challenge</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/flexbox.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">CSS</span>
+          <span>CSS Challenge</span>
+        </a>
+        <nav aria-label="Challenge navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Overview</a></li>
+            <li><a href="flexbox-cards.html" class="nav-link is-active" aria-current="page">Flexbox</a></li>
+            <li><a href="grid-dashboard.html" class="nav-link">Grid</a></li>
+            <li><a href="animations.html" class="nav-link">Animations</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-intro">
+        <div class="container">
+          <span class="eyebrow">Challenge 01 · css/flexbox.css</span>
+          <h1 class="page-title">Responsive Flexbox Card Row</h1>
+          <p class="page-lead">
+            Three equal-height cards arranged horizontally on desktop using Flexbox, stacking
+            cleanly into a single vertical column at <code>768px</code> and below.
+          </p>
+        </div>
+      </section>
+
+      <!-- Testimonial Row -->
+      <section class="section" aria-label="Team testimonials row">
+        <div class="container">
+          <header class="section-header">
+            <div>
+              <h2 class="section-title">Developer Testimonials</h2>
+              <p class="section-desc">Hover any card to preview the elevation transition.</p>
+            </div>
+          </header>
+
+          <div class="flex-card-row">
+            <article class="flex-card">
+              <div class="flex-card-top">
+                <span class="flex-card-badge">Performance</span>
+                <h3 class="flex-card-title">Faster Interface Delivery</h3>
+                <p class="flex-card-quote">
+                  &ldquo;Switching our pricing and feature bands to Flexbox cut layout CSS by nearly
+                  half and eliminated uneven card heights across every browser.&rdquo;
+                </p>
+              </div>
+              <div class="flex-card-footer">
+                <span class="flex-avatar" aria-hidden="true">MD</span>
+                <div class="flex-author-info">
+                  <span class="flex-author-name">Meera Deshmukh</span>
+                  <span class="flex-author-role">Frontend Lead, PixelCraft</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="flex-card">
+              <div class="flex-card-top">
+                <span class="flex-card-badge flex-card-badge--emerald">Responsiveness</span>
+                <h3 class="flex-card-title">Effortless Mobile Flow</h3>
+                <p class="flex-card-quote">
+                  &ldquo;A single media query switching <code>flex-direction</code> to column keeps
+                  spacing, typography, and alignment razor sharp on phones and tablets.&rdquo;
+                </p>
+              </div>
+              <div class="flex-card-footer">
+                <span class="flex-avatar" aria-hidden="true">SP</span>
+                <div class="flex-author-info">
+                  <span class="flex-author-name">Siddharth Patil</span>
+                  <span class="flex-author-role">UI Engineer, BrightFlow</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="flex-card">
+              <div class="flex-card-top">
+                <span class="flex-card-badge flex-card-badge--amber">Maintainability</span>
+                <h3 class="flex-card-title">Reusable Card Pattern</h3>
+                <p class="flex-card-quote">
+                  &ldquo;Combining <code>flex: 1 1 0</code> with consistent <code>gap</code> values
+                  makes adding or reordering feature cards completely stress-free.&rdquo;
+                </p>
+              </div>
+              <div class="flex-card-footer">
+                <span class="flex-avatar" aria-hidden="true">NK</span>
+                <div class="flex-author-info">
+                  <span class="flex-author-name">Neha Joshi</span>
+                  <span class="flex-author-role">Design Systems Architect</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="flex-spec-bar">
+            <strong>CSS Properties Demonstrated:</strong>
+            <div class="flex-spec-list">
+              <code>display: flex</code>
+              <code>justify-content: space-between</code>
+              <code>align-items: stretch</code>
+              <code>gap: 1.5rem</code>
+              <code>flex: 1 1 0</code>
+              <code>flex-direction: column</code>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Built by <strong>Astik Pawar</strong> · Challenge 01: Flexbox</p>
+        <p><a href="index.html">&larr; Overview</a> · <a href="grid-dashboard.html">Next: Grid &rarr;</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

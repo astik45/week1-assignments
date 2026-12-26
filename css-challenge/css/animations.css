@@ -1,0 +1,295 @@
+/* ==========================================================================
+   Challenge 3: Subtle & Purposeful CSS Animations
+   Demonstrates: transition, transform, @keyframes
+   ========================================================================== */
+
+.anim-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.5rem;
+}
+
+.anim-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.35rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.anim-panel-head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.anim-tag {
+  align-self: flex-start;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent-dark);
+  background-color: var(--accent-soft);
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+}
+
+.anim-panel-desc {
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.anim-stage {
+  min-height: 120px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  background-color: var(--bg);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-sm);
+  padding: 1.35rem;
+}
+
+/* 1. Button Hover Animation (Slide + Arrow Shift) */
+.anim-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.78rem 1.35rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--accent);
+  background-color: var(--accent);
+  color: #FFFFFF;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.anim-btn-arrow {
+  display: inline-block;
+  transition: transform var(--transition);
+}
+
+.anim-btn:hover {
+  background-color: var(--accent-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px -8px rgba(79, 70, 229, 0.55);
+}
+
+.anim-btn:hover .anim-btn-arrow {
+  transform: translateX(5px);
+}
+
+.anim-btn--ghost {
+  background-color: transparent;
+  color: var(--accent-dark);
+}
+
+.anim-btn--ghost:hover {
+  background-color: var(--accent-soft);
+  color: var(--accent-dark);
+  box-shadow: none;
+}
+
+/* 2. Smooth Loading Spinner & Pulse Dots */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner {
+  width: 38px;
+  height: 38px;
+  border: 3px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.85s linear infinite;
+}
+
+@keyframes pulseBounce {
+  0%, 80%, 100% {
+    transform: scale(0.72);
+    opacity: 0.45;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.dot-loader {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.dot-loader span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  animation: pulseBounce 1.2s ease-in-out infinite;
+}
+
+.dot-loader span:nth-child(2) {
+  animation-delay: 0.16s;
+}
+
+.dot-loader span:nth-child(3) {
+  animation-delay: 0.32s;
+}
+
+/* 3. Fade-In Content Reveal */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  width: 100%;
+}
+
+.reveal-item {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 0.85rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink);
+  animation: fadeSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.reveal-item:nth-child(2) {
+  animation-delay: 0.14s;
+}
+
+.reveal-item:nth-child(3) {
+  animation-delay: 0.28s;
+}
+
+/* 4. Card Lift Effect */
+.lift-card {
+  width: 100%;
+  max-width: 240px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.1rem 1.2rem;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.lift-card:hover,
+.lift-card:focus-visible {
+  transform: translateY(-8px) scale(1.015);
+  box-shadow: 0 20px 34px -14px rgba(17, 24, 39, 0.22);
+  border-color: var(--accent-border);
+}
+
+.lift-card strong {
+  display: block;
+  font-family: var(--font-display);
+  color: var(--ink);
+  font-size: 0.96rem;
+  margin-bottom: 0.2rem;
+}
+
+.lift-card span {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
+/* 5. Animated Underline Navigation Links */
+.demo-nav {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  justify-content: center;
+  justify-items: center;
+  gap: 0.8rem 1.6rem;
+}
+
+.underline-link {
+  position: relative;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--ink);
+  padding: 0.25rem 0;
+  transition: color var(--transition);
+}
+
+.underline-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background-color: var(--accent);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.underline-link:hover {
+  color: var(--accent);
+}
+
+.underline-link:hover::after {
+  transform: scaleX(1);
+}
+
+/* 6. Status Beacon Pulse */
+@keyframes beacon {
+  0% {
+    box-shadow: 0 0 0 0 rgba(5, 150, 105, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 11px rgba(5, 150, 105, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(5, 150, 105, 0);
+  }
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  background-color: var(--emerald-soft);
+  color: var(--emerald);
+  border: 1px solid #A7F3D0;
+  border-radius: 999px;
+  padding: 0.55rem 1.05rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.status-beacon {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--emerald);
+  animation: beacon 1.8s ease-out infinite;
+}

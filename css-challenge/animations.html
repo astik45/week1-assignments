@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CSS Animation Challenge — Subtle transitions, transforms, and keyframe animations including button hover, spinner, fade-in reveal, card lift, and nav underline."
+    />
+    <title>Animations Challenge — CSS Challenge</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">CSS</span>
+          <span>CSS Challenge</span>
+        </a>
+        <nav aria-label="Challenge navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Overview</a></li>
+            <li><a href="flexbox-cards.html" class="nav-link">Flexbox</a></li>
+            <li><a href="grid-dashboard.html" class="nav-link">Grid</a></li>
+            <li><a href="animations.html" class="nav-link is-active" aria-current="page">Animations</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-intro">
+        <div class="container">
+          <span class="eyebrow">Challenge 03 · css/animations.css</span>
+          <h1 class="page-title">Subtle CSS Animations</h1>
+          <p class="page-lead">
+            Smooth, restrained motion components built using <code>transition</code>,
+            <code>transform</code>, and <code>@keyframes</code> with full
+            <code>prefers-reduced-motion</code> accessibility support.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" aria-label="CSS animation showcase">
+        <div class="container anim-grid">
+          <!-- 1. Button Hover Animation -->
+          <article class="anim-panel">
+            <div class="anim-panel-head">
+              <span class="anim-tag">transition + transform</span>
+              <h2>Button Hover Animation</h2>
+              <p class="anim-panel-desc">Hover to preview smooth vertical lift, shadow, and directional arrow slide.</p>
+            </div>
+            <div class="anim-stage">
+              <button type="button" class="anim-btn">
+                Get Started
+                <span class="anim-btn-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+              <button type="button" class="anim-btn anim-btn--ghost">
+                Learn More
+                <span class="anim-btn-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 2. Loading Spinner -->
+          <article class="anim-panel">
+            <div class="anim-panel-head">
+              <span class="anim-tag">@keyframes</span>
+              <h2>Loading Spinner &amp; Dots</h2>
+              <p class="anim-panel-desc">Lightweight border rotation and staggered pulse indicators for async states.</p>
+            </div>
+            <div class="anim-stage">
+              <div class="spinner" role="status" aria-label="Loading spinner example"></div>
+              <div class="dot-loader" role="status" aria-label="Pulsing dots loader example">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Fade-In Content Reveal -->
+          <article class="anim-panel">
+            <div class="anim-panel-head">
+              <span class="anim-tag">@keyframes + delay</span>
+              <h2>Staggered Fade-In Reveal</h2>
+              <p class="anim-panel-desc">Sequential entrance animating opacity and Y-translation on page load.</p>
+            </div>
+            <div class="anim-stage">
+              <div class="reveal-stack">
+                <div class="reveal-item">01 · Semantic Markup Loaded</div>
+                <div class="reveal-item">02 · Styles &amp; Tokens Ready</div>
+                <div class="reveal-item">03 · Interface Interactive</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Card Lift Effect -->
+          <article class="anim-panel">
+            <div class="anim-panel-head">
+              <span class="anim-tag">transform + box-shadow</span>
+              <h2>Interactive Card Lift</h2>
+              <p class="anim-panel-desc">Hover or focus the card to trigger a subtle elevation, scale, and border highlight.</p>
+            </div>
+            <div class="anim-stage">
+              <div class="lift-card" tabindex="0">
+                <strong>Elevation Card</strong>
+                <span>Hover or focus to lift smoothly</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Animated Underline Navigation Links -->
+          <article class="anim-panel">
+            <div class="anim-panel-head">
+              <span class="anim-tag">::after + scaleX</span>
+              <h2>Animated Nav Underlines</h2>
+              <p class="anim-panel-desc">Center-outward underline sweep using a GPU-friendly <code>scaleX</code> transform.</p>
+            </div>
+            <div class="anim-stage">
+              <div class="demo-nav">
+                <a href="index.html" class="underline-link">Overview</a>
+                <a href="flexbox-cards.html" class="underline-link">Flexbox</a>
+                <a href="grid-dashboard.html" class="underline-link">Grid</a>
+                <a href="animations.html" class="underline-link">Motion</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Live Status Beacon -->
+          <article class="anim-panel">
+            <div class="anim-panel-head">
+              <span class="anim-tag">@keyframes beacon</span>
+              <h2>Live Status Beacon</h2>
+              <p class="anim-panel-desc">Calm radial ring pulse used for availability or system health indicators.</p>
+            </div>
+            <div class="anim-stage">
+              <div class="status-pill">
+                <span class="status-beacon" aria-hidden="true"></span>
+                All systems operational
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Built by <strong>Astik Pawar</strong> · Challenge 03: CSS Animations</p>
+        <p><a href="grid-dashboard.html">&larr; Grid</a> · <a href="index.html">Back to Overview &rarr;</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

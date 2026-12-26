@@ -1,0 +1,192 @@
+/* ==========================================================================
+   Challenge 2: Responsive CSS Grid Dashboard
+   Demonstrates: display: grid, repeat(), minmax(), fr units, gap, span
+   ========================================================================== */
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: minmax(148px, auto);
+  gap: 1.25rem;
+}
+
+.grid-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.85rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.grid-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--accent-border);
+}
+
+/* Two-dimensional spanning card for featured metric */
+.grid-card--wide {
+  grid-column: span 2;
+}
+
+.grid-card--accent {
+  background: linear-gradient(135deg, #312E81, #4F46E5);
+  border-color: transparent;
+  color: #E0E7FF;
+}
+
+.grid-card--accent h3,
+.grid-card--accent .grid-metric {
+  color: #FFFFFF;
+}
+
+.grid-card--accent .grid-label {
+  color: #C7D2FE;
+}
+
+.grid-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink-muted);
+}
+
+.grid-metric {
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 2.8vw, 2.25rem);
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.1;
+}
+
+.grid-trend {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  align-self: flex-start;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+}
+
+.grid-trend--up {
+  color: var(--emerald);
+  background-color: var(--emerald-soft);
+}
+
+.grid-trend--warn {
+  color: var(--amber);
+  background-color: var(--amber-soft);
+}
+
+.grid-trend--light {
+  color: #FFFFFF;
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+/* CSS-only Bar Visualization inside wide card */
+.mini-bars {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 0.5rem;
+  align-items: end;
+  height: 76px;
+  margin-top: 0.5rem;
+}
+
+.mini-bar {
+  background-color: rgba(255, 255, 255, 0.32);
+  border-radius: 6px 6px 2px 2px;
+  transition: background-color var(--transition);
+}
+
+.grid-card--accent:hover .mini-bar--peak {
+  background-color: #FFFFFF;
+}
+
+.mini-bar:nth-child(1) { height: 38%; }
+.mini-bar:nth-child(2) { height: 55%; }
+.mini-bar:nth-child(3) { height: 48%; }
+.mini-bar:nth-child(4) { height: 68%; }
+.mini-bar:nth-child(5) { height: 62%; }
+.mini-bar:nth-child(6) { height: 80%; }
+.mini-bar:nth-child(7) { height: 74%; }
+.mini-bar--peak { height: 100%; background-color: #FFFFFF; }
+
+.grid-note {
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+/* Gallery Grid Demo (equal auto-fit tiles) */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.gallery-tile {
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: #FFFFFF;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.gallery-tile:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.gallery-tile strong {
+  font-family: var(--font-display);
+  font-size: 1rem;
+}
+
+.gallery-tile span {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  opacity: 0.86;
+}
+
+.tile--slate { background: linear-gradient(135deg, #0F172A, #334155); }
+.tile--indigo { background: linear-gradient(135deg, #312E81, #4F46E5); }
+.tile--teal { background: linear-gradient(135deg, #0F766E, #14B8A6); }
+.tile--cobalt { background: linear-gradient(135deg, #1E3A8A, #3B82F6); }
+.tile--emerald { background: linear-gradient(135deg, #065F46, #10B981); }
+.tile--ember { background: linear-gradient(135deg, #9A3412, #F97316); }
+
+/* Responsive Breakpoints */
+@media (max-width: 900px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-card--wide {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 560px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-card--wide {
+    grid-column: span 1;
+  }
+}

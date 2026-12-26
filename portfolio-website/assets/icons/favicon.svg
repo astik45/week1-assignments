@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Astik Pawar monogram">
+  <rect width="64" height="64" fill="#070707" />
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke="#FF4800" stroke-width="3" />
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#FF4800" font-family="monospace" font-size="26" font-weight="700" letter-spacing="2">AP</text>
+</svg>

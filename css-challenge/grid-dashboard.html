@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CSS Grid Layout Challenge — Responsive dashboard and gallery layout using repeat(), minmax(), and column spans."
+    />
+    <title>CSS Grid Challenge — CSS Challenge</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/grid.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">CSS</span>
+          <span>CSS Challenge</span>
+        </a>
+        <nav aria-label="Challenge navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Overview</a></li>
+            <li><a href="flexbox-cards.html" class="nav-link">Flexbox</a></li>
+            <li><a href="grid-dashboard.html" class="nav-link is-active" aria-current="page">Grid</a></li>
+            <li><a href="animations.html" class="nav-link">Animations</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-intro">
+        <div class="container">
+          <span class="eyebrow">Challenge 02 · css/grid.css</span>
+          <h1 class="page-title">Responsive CSS Grid Dashboard</h1>
+          <p class="page-lead">
+            A two-dimensional layout with <strong>7 dashboard cards</strong> and a
+            <strong>6-item gallery</strong> built with <code>repeat()</code>,
+            <code>minmax()</code>, column spanning, and responsive breakpoint reflow.
+          </p>
+        </div>
+      </section>
+
+      <!-- Analytics Dashboard Grid (7 items) -->
+      <section class="section" aria-label="Analytics dashboard grid">
+        <div class="container">
+          <header class="section-header">
+            <div>
+              <h2 class="section-title">Product Telemetry Grid (7 Items)</h2>
+              <p class="section-desc">
+                <code>repeat(3, minmax(0, 1fr))</code> on desktop &rarr; 2 columns on tablet &rarr;
+                1 column on mobile.
+              </p>
+            </div>
+          </header>
+
+          <div class="dashboard-grid">
+            <article class="grid-card grid-card--wide grid-card--accent">
+              <div>
+                <span class="grid-label">Monthly Active Developers</span>
+                <p class="grid-metric">24,860</p>
+              </div>
+              <div class="mini-bars" role="img" aria-label="8-week growth bar visualization">
+                <span class="mini-bar"></span>
+                <span class="mini-bar"></span>
+                <span class="mini-bar"></span>
+                <span class="mini-bar"></span>
+                <span class="mini-bar"></span>
+                <span class="mini-bar"></span>
+                <span class="mini-bar"></span>
+                <span class="mini-bar mini-bar--peak"></span>
+              </div>
+              <span class="grid-trend grid-trend--light">+18.4% vs last month</span>
+            </article>
+
+            <article class="grid-card">
+              <span class="grid-label">API Uptime</span>
+              <p class="grid-metric">99.98%</p>
+              <span class="grid-trend grid-trend--up">Healthy</span>
+            </article>
+
+            <article class="grid-card">
+              <span class="grid-label">Avg. Response Time</span>
+              <p class="grid-metric">142 ms</p>
+              <span class="grid-trend grid-trend--up">-22 ms</span>
+            </article>
+
+            <article class="grid-card">
+              <span class="grid-label">Deployments</span>
+              <p class="grid-metric">318</p>
+              <span class="grid-trend grid-trend--up">+12 this week</span>
+            </article>
+
+            <article class="grid-card">
+              <span class="grid-label">Open Issues</span>
+              <p class="grid-metric">14</p>
+              <span class="grid-trend grid-trend--warn">3 high priority</span>
+            </article>
+
+            <article class="grid-card">
+              <span class="grid-label">Lighthouse Perf</span>
+              <p class="grid-metric">98 / 100</p>
+              <span class="grid-note">Verified across mobile &amp; desktop viewports.</span>
+            </article>
+
+            <article class="grid-card grid-card--wide">
+              <span class="grid-label">Storage Utilization</span>
+              <p class="grid-metric">64.2 GB / 100 GB</p>
+              <span class="grid-note">
+                Demonstrates <code>grid-column: span 2</code> collapsing back to 1 column on screens
+                below <code>560px</code>.
+              </span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Auto-Fit Visual Gallery (6 equal tiles) -->
+      <section class="section" aria-label="Color gradient gallery grid">
+        <div class="container">
+          <header class="section-header">
+            <div>
+              <h2 class="section-title">Auto-Fit Gallery (6 Items)</h2>
+              <p class="section-desc">
+                Fluid column count via <code>repeat(auto-fit, minmax(270px, 1fr))</code> — 3 columns
+                on desktop, 2 on tablet, 1 on mobile with no media queries required.
+              </p>
+            </div>
+          </header>
+
+          <div class="gallery-grid">
+            <article class="gallery-tile tile--slate">
+              <strong>01 · Slate Grid</strong>
+              <span>aspect-ratio: 4 / 3</span>
+            </article>
+            <article class="gallery-tile tile--indigo">
+              <strong>02 · Indigo Depth</strong>
+              <span>gap: 1rem</span>
+            </article>
+            <article class="gallery-tile tile--teal">
+              <strong>03 · Teal Horizon</strong>
+              <span>auto-fit columns</span>
+            </article>
+            <article class="gallery-tile tile--cobalt">
+              <strong>04 · Cobalt Beam</strong>
+              <span>minmax(270px, 1fr)</span>
+            </article>
+            <article class="gallery-tile tile--emerald">
+              <strong>05 · Emerald Pulse</strong>
+              <span>equal spacing</span>
+            </article>
+            <article class="gallery-tile tile--ember">
+              <strong>06 · Ember Glow</strong>
+              <span>hover lift</span>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Built by <strong>Astik Pawar</strong> · Challenge 02: CSS Grid</p>
+        <p><a href="flexbox-cards.html">&larr; Flexbox</a> · <a href="animations.html">Next: Animations &rarr;</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

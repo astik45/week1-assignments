@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Astik Pawar — Final-year B.Tech Computer Science (AI) student and AI Full-Stack Developer building RAG pipelines, REST APIs, and responsive web applications."
+    />
+    <title>Astik Pawar — AI Full-Stack Developer</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;1,400;1,600&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Header & Navigation -->
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand" aria-label="Astik Pawar Home">
+          <span class="brand-mark">AP</span>
+          <span class="brand-text">
+            <span class="brand-name">Astik Pawar</span>
+            <span class="brand-role">AI Full-Stack</span>
+          </span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link is-active" aria-current="page">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+          <div class="nav-actions">
+            <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch color theme">
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+              </svg>
+            </button>
+            <a href="assets/resume/Astik_Resume.pdf" download class="btn btn-primary btn-sm">Resume</a>
+          </div>
+        </nav>
+
+        <div class="nav-controls-mobile">
+          <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch color theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            data-menu-toggle
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            aria-label="Toggle navigation menu"
+          >
+            <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+      <a href="index.html" class="nav-link is-active" aria-current="page">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <div class="mobile-drawer-socials">
+        <a href="assets/resume/Astik_Resume.pdf" download class="btn btn-primary btn-sm">Resume</a>
+        <a href="https://github.com/astik45" target="_blank" rel="noreferrer" class="btn btn-outline btn-sm">GitHub</a>
+      </div>
+    </nav>
+
+    <main id="main-content">
+      <!-- Hero Banner -->
+      <section class="hero" aria-label="Introduction">
+        <span class="hero-watermark" aria-hidden="true">27</span>
+        <span class="hero-vertical-note" aria-hidden="true">
+          AI Full-Stack Developer — Pune, India — Astik Pawar
+        </span>
+
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="hero-status">
+              <span class="eyebrow">AI Full-Stack Developer</span>
+              <span class="status-line" aria-hidden="true"></span>
+              <span class="status-badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                Open for internships
+              </span>
+            </div>
+
+            <h1 class="hero-title">Astik<br />Pawar</h1>
+
+            <div class="hero-subtitle-row">
+              <span class="hero-accent-bar" aria-hidden="true"></span>
+              <p class="hero-subtitle">Full-Stack &amp; AI-Integrated Systems</p>
+            </div>
+
+            <p class="hero-description">
+              Final-year Computer Science (Artificial Intelligence) student building
+              responsive web applications, REST APIs, RAG pipelines, and database-driven
+              systems with Python, Java, React.js, Spring Boot, and FastAPI.
+            </p>
+
+            <div class="hero-meta">
+              <span class="hero-meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Pune, Maharashtra
+              </span>
+              <span class="hero-meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+                CGPA: 8.2
+              </span>
+              <span class="hero-meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+                B.Tech AI 2023–2027
+              </span>
+            </div>
+
+            <div class="hero-cta-group">
+              <a href="projects.html" class="btn btn-primary">
+                View Projects
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a href="assets/resume/Astik_Resume.pdf" download class="btn btn-outline">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Download Resume
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="avatar-frame">
+              <div class="hero-ring-outer" aria-hidden="true"></div>
+              <div class="hero-ring-dashed" aria-hidden="true"></div>
+              <div class="avatar-circle">
+                <img
+                  src="assets/images/profile.jpeg"
+                  alt="Portrait of Astik Pawar, AI Full-Stack Developer"
+                  class="avatar-img"
+                  width="330"
+                  height="330"
+                />
+                <div class="avatar-overlay" aria-hidden="true"></div>
+                <div class="avatar-chip">
+                  <span class="status-dot-pulse" aria-hidden="true"></span>
+                  <span class="avatar-chip-text">OPEN_TO_WORK</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Snapshot Stats -->
+      <section class="section section--alt reveal" aria-label="Profile highlights">
+        <div class="container">
+          <div class="stats-row">
+            <article class="stat-card">
+              <span class="stat-value">8.2</span>
+              <span class="stat-label">B.Tech CGPA</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-value">3+</span>
+              <span class="stat-label">Resume Projects</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-value">7</span>
+              <span class="stat-label">Skill Domains</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-value">4</span>
+              <span class="stat-label">Certifications</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Summary Preview -->
+      <section class="section reveal" id="about-preview">
+        <div class="container">
+          <header class="section-header">
+            <span class="eyebrow">Professional Summary</span>
+            <h2 class="section-title">Building Practical AI &amp; Full-Stack Products</h2>
+            <div class="section-rule"></div>
+          </header>
+
+          <div class="about-grid">
+            <article class="card">
+              <span class="card-label">Profile Overview</span>
+              <h3 class="card-heading">Clean system design, scalable architecture, and practical AI.</h3>
+              <p>
+                Final-year Computer Science (Artificial Intelligence) student at GH Raisoni College
+                of Engineering and Management, Pune with a strong foundation in full stack
+                development, AI-integrated application development, Python, Java, backend systems,
+                and modern web technologies.
+              </p>
+              <p>
+                Passionate about turning real-world ideas into reliable web applications, REST APIs,
+                and database-driven products.
+              </p>
+              <div class="project-actions">
+                <a href="about.html" class="btn btn-outline btn-sm">More About Me</a>
+              </div>
+            </article>
+
+            <div class="focus-grid">
+              <article class="card card-lift">
+                <div class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                    <rect x="9" y="9" width="6" height="6"></rect>
+                    <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
+                  </svg>
+                </div>
+                <h3 class="card-heading">AI &amp; RAG Systems</h3>
+                <p>LLM APIs, Gemini 2.5 Flash, semantic embeddings, and Pinecone vector retrieval.</p>
+              </article>
+
+              <article class="card card-lift">
+                <div class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="2" width="20" height="8" rx="2"></rect>
+                    <rect x="2" y="14" width="20" height="8" rx="2"></rect>
+                    <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                    <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                  </svg>
+                </div>
+                <h3 class="card-heading">Backend Engineering</h3>
+                <p>FastAPI, Spring Boot, Node.js, REST APIs, and JWT authentication workflows.</p>
+              </article>
+
+              <article class="card card-lift">
+                <div class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                    <line x1="3" y1="9" x2="21" y2="9"></line>
+                    <line x1="9" y1="21" x2="9" y2="9"></line>
+                  </svg>
+                </div>
+                <h3 class="card-heading">Responsive Frontend</h3>
+                <p>Semantic HTML5, CSS3, React.js, Tailwind CSS, and accessible mobile-first UI.</p>
+              </article>
+
+              <article class="card card-lift">
+                <div class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                    <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                  </svg>
+                </div>
+                <h3 class="card-heading">Databases &amp; Cloud</h3>
+                <p>MySQL, MongoDB, Firebase Storage/Firestore, Pinecone, and SQLite systems.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Core Tech Stack Snapshot -->
+      <section class="section section--alt reveal" id="skills-preview">
+        <div class="container">
+          <header class="section-header">
+            <span class="eyebrow">Technical Stack</span>
+            <h2 class="section-title">Tools &amp; Technologies I Build With</h2>
+            <div class="section-rule"></div>
+          </header>
+
+          <div class="skills-grid">
+            <article class="card">
+              <div class="skill-card-head">
+                <h3 class="skill-card-title">Languages &amp; AI / ML</h3>
+              </div>
+              <div class="tag-list">
+                <span class="tag tag--accent">Python</span>
+                <span class="tag tag--accent">Java</span>
+                <span class="tag">RAG</span>
+                <span class="tag">LLM APIs</span>
+                <span class="tag">Generative AI</span>
+                <span class="tag">NLP</span>
+                <span class="tag">Computer Vision</span>
+                <span class="tag">Deep Learning</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="skill-card-head">
+                <h3 class="skill-card-title">Frontend &amp; Backend</h3>
+              </div>
+              <div class="tag-list">
+                <span class="tag">React.js</span>
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">Bootstrap</span>
+                <span class="tag tag--accent">Node.js</span>
+                <span class="tag tag--accent">Spring Boot</span>
+                <span class="tag tag--accent">FastAPI</span>
+                <span class="tag">JWT Auth</span>
+                <span class="tag">REST APIs</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="skill-card-head">
+                <h3 class="skill-card-title">Databases &amp; Tools</h3>
+              </div>
+              <div class="tag-list">
+                <span class="tag">MySQL</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">Vector Databases</span>
+                <span class="tag">Firebase</span>
+                <span class="tag">Pinecone</span>
+                <span class="tag">Git &amp; GitHub</span>
+                <span class="tag">Postman</span>
+                <span class="tag">Linux</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Projects Preview -->
+      <section class="section reveal" id="projects-preview">
+        <div class="container">
+          <header class="section-header">
+            <span class="eyebrow">Selected Work</span>
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="section-rule"></div>
+            <p class="section-lead">
+              A snapshot of my core engineering projects across AI/RAG pipelines, full-stack
+              cloud applications, and computer vision systems.
+            </p>
+          </header>
+
+          <div class="projects-preview-grid">
+            <article class="project-preview-card">
+              <div class="project-meta">
+                <span class="project-category">AI / RAG Platform</span>
+                <span class="project-stack-short">FastAPI + Pinecone</span>
+              </div>
+              <h3 class="project-title">ResumeRank</h3>
+              <p class="project-summary">
+                AI resume intelligence and ranking system parsing PDFs with pypdf, creating 384d
+                Gemini embeddings in Pinecone, and serving 6 FastAPI endpoints plus a Streamlit
+                ranking dashboard.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Python</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">Gemini 2.5</span>
+                <span class="tag">RAG</span>
+              </div>
+            </article>
+
+            <article class="project-preview-card">
+              <div class="project-meta">
+                <span class="project-category">Full-Stack App</span>
+                <span class="project-stack-short">Spring Boot + Firebase</span>
+              </div>
+              <h3 class="project-title">QRCloud</h3>
+              <p class="project-summary">
+                Cloud-backed QR code and file-sharing platform with Spring Boot REST APIs,
+                Firebase Storage &amp; Firestore history, TinyURL short links, and customizable
+                client-side QR rendering.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Java</span>
+                <span class="tag">Spring Boot</span>
+                <span class="tag">Firebase</span>
+                <span class="tag">REST API</span>
+              </div>
+            </article>
+
+            <article class="project-preview-card">
+              <div class="project-meta">
+                <span class="project-category">Computer Vision</span>
+                <span class="project-stack-short">InsightFace + OpenCV</span>
+              </div>
+              <h3 class="project-title">Smart Face Attendance System</h3>
+              <p class="project-summary">
+                Python desktop application for webcam-based facial recognition and automated
+                attendance using ArcFace &amp; SCRFD via InsightFace, SQLite storage, CSV export,
+                and admin auth.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Python</span>
+                <span class="tag">InsightFace</span>
+                <span class="tag">OpenCV</span>
+                <span class="tag">SQLite</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="project-actions">
+            <a href="projects.html" class="btn btn-primary">Explore All Projects</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call to Action -->
+      <section class="section section--alt reveal" aria-label="Collaboration call to action">
+        <div class="container">
+          <div class="cta-banner">
+            <div>
+              <span class="eyebrow">Let's Connect</span>
+              <h2 class="section-title">Open to Internships &amp; Fresher Roles</h2>
+              <p class="section-lead">
+                Interested in collaborating on web development, backend APIs, or AI-powered
+                applications? Reach out anytime.
+              </p>
+            </div>
+            <div class="cta-banner-actions">
+              <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+              <a href="https://github.com/astik45" target="_blank" rel="noreferrer" class="btn btn-outline">
+                GitHub Profile
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a href="index.html" class="brand" aria-label="Astik Pawar Home">
+          <span class="brand-mark">AP</span>
+          <span class="brand-name">Astik Pawar</span>
+        </a>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+          <a href="https://github.com/astik45" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://linkedin.com/in/astik-pawar" target="_blank" rel="noreferrer">LinkedIn</a>
+        </nav>
+
+        <p class="footer-copy">
+          &copy; <span data-year>2026</span> Astik Pawar. Built in Pune, India.
+        </p>
+      </div>
+    </footer>
+
+    <button type="button" class="back-to-top" aria-label="Scroll back to top" title="Back to top">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

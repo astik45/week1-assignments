@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Projects by Astik Pawar — ResumeRank, QRCloud, Smart Face Attendance System, and IntervueAI with architecture breakdowns."
+    />
+    <title>Projects — Astik Pawar</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;1,400;1,600&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand" aria-label="Astik Pawar Home">
+          <span class="brand-mark">AP</span>
+          <span class="brand-text">
+            <span class="brand-name">Astik Pawar</span>
+            <span class="brand-role">AI Full-Stack</span>
+          </span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="projects.html" class="nav-link is-active" aria-current="page">Projects</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+          <div class="nav-actions">
+            <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch color theme">
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+              </svg>
+            </button>
+            <a href="assets/resume/Astik_Resume.pdf" download class="btn btn-primary btn-sm">Resume</a>
+          </div>
+        </nav>
+
+        <div class="nav-controls-mobile">
+          <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch color theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            data-menu-toggle
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            aria-label="Toggle navigation menu"
+          >
+            <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="projects.html" class="nav-link is-active" aria-current="page">Projects</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <div class="mobile-drawer-socials">
+        <a href="assets/resume/Astik_Resume.pdf" download class="btn btn-primary btn-sm">Resume</a>
+        <a href="https://github.com/astik45" target="_blank" rel="noreferrer" class="btn btn-outline btn-sm">GitHub</a>
+      </div>
+    </nav>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span>Projects</span>
+          </nav>
+          <h1 class="page-hero-title">Selected Projects</h1>
+          <p class="page-hero-desc">
+            Filter by category, expand implementation milestones, and inspect interactive system
+            architecture pipelines.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <!-- Category Filter Controls -->
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+              All Projects (4)
+            </button>
+            <button type="button" class="filter-btn" data-filter="ai-ml" aria-pressed="false">
+              AI &amp; RAG Systems
+            </button>
+            <button type="button" class="filter-btn" data-filter="full-stack" aria-pressed="false">
+              Full-Stack Apps
+            </button>
+            <button type="button" class="filter-btn" data-filter="computer-vision" aria-pressed="false">
+              Computer Vision
+            </button>
+          </div>
+
+          <div class="project-list">
+            <!-- Project 1: ResumeRank -->
+            <article class="project-card is-expanded reveal" data-category="ai-ml">
+              <button type="button" class="project-header" aria-expanded="true">
+                <div class="project-header-top">
+                  <div>
+                    <div class="project-meta">
+                      <span class="project-category">AI / RAG Platform</span>
+                      <span class="project-stack-short">Python · FastAPI · Pinecone</span>
+                    </div>
+                    <h2 class="project-title">ResumeRank</h2>
+                    <p class="project-summary">
+                      AI-powered resume intelligence and ranking system that parses PDF resumes,
+                      creates semantic embeddings, indexes vectors in Pinecone, and retrieves
+                      role-matched candidates.
+                    </p>
+                  </div>
+                  <span class="project-toggle-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </span>
+                </div>
+              </button>
+
+              <div class="project-body">
+                <div class="project-detail-grid">
+                  <div>
+                    <h3 class="milestone-heading">Key Implementation Milestones</h3>
+                    <ul class="milestone-list">
+                      <li>Parsed PDFs via pypdf, chunked into 500-char segments, and embedded using Gemini Embedding-2 (384d).</li>
+                      <li>Indexed vectors in Pinecone with role-based classification (backend / frontend / AI-ML / cloud).</li>
+                      <li>Built 6 FastAPI endpoints for ingest, batch upload, search, and candidate retrieval.</li>
+                      <li>Deployed Streamlit dashboard with similarity scoring, ranking, and Gemini-generated summaries.</li>
+                    </ul>
+
+                    <div class="tag-list">
+                      <span class="tag">Python</span>
+                      <span class="tag">FastAPI</span>
+                      <span class="tag">Gemini 2.5 Flash</span>
+                      <span class="tag">Pinecone</span>
+                      <span class="tag">RAG</span>
+                      <span class="tag">Streamlit</span>
+                    </div>
+
+                    <div class="project-actions">
+                      <a href="https://github.com/astik45" target="_blank" rel="noreferrer" class="btn btn-primary btn-sm">
+                        View on GitHub
+                      </a>
+                    </div>
+                  </div>
+
+                  <aside class="arch-panel" aria-label="ResumeRank architecture">
+                    <div class="arch-header">
+                      <span>System Architecture</span>
+                      <span>Hover or tap nodes</span>
+                    </div>
+                    <div class="arch-nodes">
+                      <button type="button" class="arch-node" data-node-title="PDF Parser (pypdf)" data-node-desc="Extracts clean text from uploaded PDF resumes and chunks content into 500-character segments.">
+                        <span>Resume PDF &amp; pypdf</span>
+                        <span class="arch-node-type">Input</span>
+                      </button>
+                      <button type="button" class="arch-node" data-node-title="Gemini Embedding-2" data-node-desc="Generates 384-dimensional semantic embeddings for accurate role-based resume matching.">
+                        <span>Gemini Embedding-2 (384d)</span>
+                        <span class="arch-node-type">Process</span>
+                      </button>
+                      <button type="button" class="arch-node" data-node-title="Pinecone Vector DB" data-node-desc="Stores indexed embeddings with metadata filters for backend, frontend, AI-ML, and cloud roles.">
+                        <span>Pinecone Vector DB</span>
+                        <span class="arch-node-type">Storage</span>
+                      </button>
+                      <button type="button" class="arch-node" data-node-title="FastAPI Backend" data-node-desc="Exposes 6 REST endpoints handling ingest, batch upload, semantic search, and retrieval.">
+                        <span>FastAPI (6 Endpoints)</span>
+                        <span class="arch-node-type">API</span>
+                      </button>
+                      <button type="button" class="arch-node" data-node-title="Streamlit Dashboard" data-node-desc="Displays similarity scores, ranked candidates, and Gemini-generated summaries.">
+                        <span>Streamlit Dashboard</span>
+                        <span class="arch-node-type">Output</span>
+                      </button>
+                    </div>
+                    <div class="arch-detail-box">
+                      <span class="arch-detail-title">Pipeline Inspector</span>
+                      <span class="arch-detail-text">Select or hover any architecture node above to inspect its role.</span>
+                    </div>
+                  </aside>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: QRCloud -->
+            <article class="project-card reveal" data-category="full-stack">
+              <button type="button" class="project-header" aria-expanded="false">
+                <div class="project-header-top">
+                  <div>
+                    <div class="project-meta">
+                      <span class="project-category">Full-Stack App</span>
+                      <span class="project-stack-short">Java · Spring Boot · Firebase</span>
+                    </div>
+                    <h2 class="project-title">QRCloud</h2>
+                    <p class="project-summary">
+                      Cloud-backed QR code and file-sharing platform that uploads files, tracks
+                      URL history, generates short links, and renders customizable QR codes.
+                    </p>
+                  </div>
+                  <span class="project-toggle-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </span>
+                </div>
+              </button>
+
+              <div class="project-body">
+                <div class="project-detail-grid">
+                  <div>
+                    <h3 class="milestone-heading">Key Implementation Milestones</h3>
+                    <ul class="milestone-list">
+                      <li>Built Spring Boot REST APIs for dynamic QR generation and URL management.</li>
+                      <li>Integrated Firebase Storage and Firestore for file storage and history tracking.</li>
+                      <li>Implemented client-side QR code rendering with customizable shapes, colors, and error-correction levels.</li>
+                      <li>Integrated TinyURL API for short link generation from Firebase-hosted files (images, PDFs, videos).</li>
+                    </ul>
+
+                    <div class="tag-list">
+                      <span class="tag">Java</span>
+                      <span class="tag">Spring Boot</span>
+                      <span class="tag">Firebase Storage</span>
+                      <span class="tag">Firestore</span>
+                      <span class="tag">REST API</span>
+                      <span class="tag">TinyURL API</span>
+                    </div>
+
+                    <div class="project-actions">
+                      <a href="https://github.com/astik45" target="_blank" rel="noreferrer" class="btn btn-primary btn-sm">
+                        View on GitHub
+                      </a>
+                    </div>
+                  </div>
+
+                  <aside class="arch-panel" aria-label="QRCloud architecture">
+                    <div class="arch-header">
+                      <span>System Architecture</span>
+                      <span>Hover or tap nodes</span>
+                    </div>
+                    <div class="arch-nodes">
+                      <button type="button" class="arch-node" data-node-title="File / URL Input" data-node-desc="Accepts user files (images, PDFs, videos) or URLs for dynamic QR generation.">
+                        <span>File / URL Upload</span>
+                        <span class="arch-node-type">Input</span>
+                      </button>
+                      <button type="button" class="arch-node" data-node-title="Spring Boot REST API" data-node-desc="Coordinates upload routing, URL management, and short-link integration.">
+                        <span>Spring Boot API</span>
+                        <span class="arch-node-type">Process</span>
+                      </button>
+                      <button type="button" class="arch-node" data-node-title="Firebase Storage &amp; Firestore" data-node-desc="Hosts uploaded media files and persists metadata plus generation history.">
+                        <span>Firebase Storage &amp; DB</span>
+                        <span class="arch-node-type">Storage</span>
+                      </button>
+                      <button type="button" class="arch-node" data-node-title="TinyURL API" data-node-desc="Converts long Firebase-hosted file links into concise shareable short URLs.">
+                        <span>TinyURL API</span>
+                        <span class="arch-node-type">Service</span>
+                      </button>
+                      <button type="button" class="arch-node" data-node-title="QR Frontend Renderer" data-node-desc="Generates customizable QR codes client-side with colors, shapes, and error correction.">
+                        <span>Custom QR Renderer</span>
+                        <span class="arch-node-type">Output</span>
+                      </button>
+                    </div>
+                    <div class="arch-detail-box">
+                      <span class="arch-detail-title">Pipeline Inspector</span>
+                      <span class="arch-detail-text">Select or hover any architecture node above to inspect its role.</span>
+                    </div>
+                  </aside>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: Smart Face Attendance System (NEW from Resume) -->
+            <article class="project-card reveal" data-category="computer-vision ai-ml">
+              <button type="button" class="project-header" aria-expanded="false">
+                <div class="project-header-top">
+                  <div>
+                    <div class="project-meta">
+                      <span class="project-category">Computer Vision</span>
+                      <span class="project-stack-short">Python · InsightFace · OpenCV</span>
+                    </div>
+                    <h2 class="project-title">Smart Face Attendance System</h2>
+                    <p class="project-summary">
+                      Python desktop application for webcam-based facial recognition and automated
+                      attendance monitoring with SQLite persistence, CSV exports, and admin login.
+                    </p>
+                  </div>
+                  <span class="project-toggle-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </span>
+                </div>
+              </button>
+
+              <div class="project-body">
+                <div class="project-detail-grid">
+                  <div>
+                    <h3 class="milestone-heading">Key Implementation Milestones</h3>
+                    <ul class="milestone-list">
+                      <li>Built a Python desktop application for webcam-based facial recognition and automated attendance.</li>
+                      <li>Integrated ArcFace and SCRFD through InsightFace for face detection and identification.</li>
+                      <li>Implemented student registration, SQLite attendance storage, and CSV report generation.</li>
+                      <li>Added admin authentication and attendance history management for secure attendance monitoring.</li>
+                    </ul>
+
+                    <div class="tag-list">
+                      <span class="tag">Python</span>
+                      <span class="tag">InsightFace</span>
+                      <span class="tag">ArcFace</span>
+                      <span class="tag">SCRFD</span>
+                      <span class="tag">OpenCV</span>
+                      <span class="tag">SQLite</span>
+                    </div>
+
+                    <div class="project-actions">
+                      <a href="https://github.com/astik45" target="_blank" rel="noreferrer" class="btn btn-primary btn-sm">
+                        View on GitHub
+                      </a>
+                    </div>
+                  </div>
+
+                  <aside class="arch-panel" aria-label="Smart Face Attendance System architecture">
+                    <div class="arch-header">
+                      <span>System Architecture</span>
+                      <span>Hover or tap nodes</span>
+                    </div>
+                    <div class="arch-nodes">
+                      <button type="button" class="arch-node" data-node-title="OpenCV Webcam Stream" data-node-desc="Captures real-time video frames for student registration and attendance checks.">
+                        <span>Webcam Video Feed</span>
+                        <span class="arch-node-type">Input</span>
+                      </button>
+                      <button type="button" class="arch-node" data-node-title="SCRFD Face Detection" data-node-desc="Detects and localizes faces accurately across live camera frames via InsightFace.">
+                        <span>SCRFD Detector</span>
+                        <span class="arch-node-type">Process</span>
+                      </button>
+                      <button type="button" class="arch-node" data-node-title="ArcFace Recognition" data-node-desc="Matches facial embeddings against registered student profiles for identification.">
+                        <span>ArcFace Identification</span>
+                        <span class="arch-node-type">Model</span>
+                      </button>
+                      <button type="button" class="arch-node" data-node-title="SQLite Storage" data-node-desc="Stores student records, admin authentication credentials, and timestamped attendance logs.">
+                        <span>SQLite Database</span>
+                        <span class="arch-node-type">Storage</span>
+                      </button>
+                      <button type="button" class="arch-node" data-node-title="CSV Reports &amp; Admin UI" data-node-desc="Provides secure admin history monitoring and one-click CSV attendance report exports.">
+                        <span>Admin History &amp; CSV</span>
+                        <span class="arch-node-type">Output</span>
+                      </button>
+                    </div>
+                    <div class="arch-detail-box">
+                      <span class="arch-detail-title">Pipeline Inspector</span>
+                      <span class="arch-detail-text">Select or hover any architecture node above to inspect its role.</span>
+                    </div>
+                  </aside>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4: IntervueAI (Additional Showcase Project) -->
+            <article class="project-card reveal" data-category="ai-ml full-stack">
+              <button type="button" class="project-header" aria-expanded="false">
+                <div class="project-header-top">
+                  <div>
+                    <div class="project-meta">
+                      <span class="project-category">AI / Full-Stack</span>
+                      <span class="project-stack-short">Spring Boot · React · WebSocket</span>
+                    </div>
+                    <h2 class="project-title">IntervueAI</h2>
+                    <p class="project-summary">
+                      AI-powered mock interview platform with webcam, MCQ, and resume-based modes,
+                      real-time Gemini scoring, JWT-secured APIs, and WebSocket peer rooms.
+                    </p>
+                  </div>
+                  <span class="project-toggle-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </span>
+                </div>
+              </button>
+
+              <div class="project-body">
+                <div class="project-detail-grid">
+                  <div>
+                    <h3 class="milestone-heading">Key Implementation Milestones</h3>
+                    <ul class="milestone-list">
+                      <li>Built interview modes for webcam practice, technical MCQs, and resume-based preparation flows.</li>
+                      <li>Integrated Gemini AI inside a Spring Boot backend to score spoken interview answers in real time.</li>
+                      <li>Secured APIs with Spring Security, JWT authentication, custom filters, and role-based access control.</li>
+                      <li>Implemented WebSocket peer matching for live rooms, including creation, joining, and teardown.</li>
+                    </ul>
+
+                    <div class="tag-list">
+                      <span class="tag">Java</span>
+                      <span class="tag">Spring Boot</span>
+                      <span class="tag">React.js</span>
+                      <span class="tag">WebSocket</span>
+                      <span class="tag">Gemini AI</span>
+                      <span class="tag">MySQL</span>
+                    </div>
+
+                    <div class="project-actions">
+                      <a href="https://github.com/astik45" target="_blank" rel="noreferrer" class="btn btn-primary btn-sm">
+                        View on GitHub
+                      </a>
+                    </div>
+                  </div>
+
+                  <aside class="arch-panel" aria-label="IntervueAI architecture">
+                    <div class="arch-header">
+                      <span>System Architecture</span>
+                      <span>Hover or tap nodes</span>
+                    </div>
+                    <div class="arch-nodes">
+                      <button type="button" class="arch-node" data-node-title="React Dashboard" data-node-desc="Hosts webcam practice sessions, MCQ flows, timers, and feedback views.">
+                        <span>React Interview UI</span>
+                        <span class="arch-node-type">Client</span>
+                      </button>
+                      <button type="button" class="arch-node" data-node-title="Spring Boot APIs" data-node-desc="Handles JWT authentication, role-based access control, and evaluation orchestration.">
+                        <span>Spring Boot + Security</span>
+                        <span class="arch-node-type">Backend</span>
+                      </button>
+                      <button type="button" class="arch-node" data-node-title="Gemini Evaluation" data-node-desc="Analyzes candidate answers and generates real-time scoring and feedback.">
+                        <span>Gemini AI Scoring</span>
+                        <span class="arch-node-type">AI</span>
+                      </button>
+                      <button type="button" class="arch-node" data-node-title="WebSocket Rooms" data-node-desc="Manages full-duplex live peer matching rooms with creation and teardown.">
+                        <span>WebSocket Rooms</span>
+                        <span class="arch-node-type">Realtime</span>
+                      </button>
+                      <button type="button" class="arch-node" data-node-title="MySQL Database" data-node-desc="Stores user profiles, interview sessions, scores, and performance history.">
+                        <span>MySQL Database</span>
+                        <span class="arch-node-type">Storage</span>
+                      </button>
+                    </div>
+                    <div class="arch-detail-box">
+                      <span class="arch-detail-title">Pipeline Inspector</span>
+                      <span class="arch-detail-text">Select or hover any architecture node above to inspect its role.</span>
+                    </div>
+                  </aside>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a href="index.html" class="brand" aria-label="Astik Pawar Home">
+          <span class="brand-mark">AP</span>
+          <span class="brand-name">Astik Pawar</span>
+        </a>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+          <a href="https://github.com/astik45" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://linkedin.com/in/astik-pawar" target="_blank" rel="noreferrer">LinkedIn</a>
+        </nav>
+
+        <p class="footer-copy">
+          &copy; <span data-year>2026</span> Astik Pawar. Built in Pune, India.
+        </p>
+      </div>
+    </footer>
+
+    <button type="button" class="back-to-top" aria-label="Scroll back to top" title="Back to top">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

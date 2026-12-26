@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="CSS Challenge layout grid logo">
+  <rect width="64" height="64" rx="14" fill="#4F46E5" />
+  <rect x="13" y="15" width="11" height="34" rx="3" fill="#FFFFFF" />
+  <rect x="26.5" y="15" width="11" height="20" rx="3" fill="#C7D2FE" />
+  <rect x="26.5" y="37.5" width="11" height="11.5" rx="3" fill="#FFFFFF" />
+  <rect x="40" y="15" width="11" height="14" rx="3" fill="#FFFFFF" />
+  <rect x="40" y="31.5" width="11" height="17.5" rx="3" fill="#C7D2FE" />
+</svg>
