@@ -60,9 +60,6 @@ python -m http.server 8092 --directory business-landing-page
 
 Then open `http://localhost:8092/index.html` (or double-click `index.html`).
 
-## Live Deployment
-
-- **Live URL:** _Add GitHub Pages / Netlify / Vercel link after deployment_
 
 ## Screenshots
 
