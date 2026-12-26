@@ -61,10 +61,6 @@ python -m http.server 8093 --directory css-challenge
 
 Then visit `http://localhost:8093/index.html`.
 
-## Live Deployment
-
-- **Live URL:** _Add GitHub Pages / Netlify / Vercel link after deployment_
-
 ## Screenshots
 
 All required screenshots are captured and stored in `week1-assignments/screenshots/CSS Challenge/`:
