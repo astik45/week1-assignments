@@ -6,7 +6,7 @@ A collection of three frontend projects built for **WeIntern Pvt Ltd — Web Dev
 
 | Project | Folder | Summary | Live Link |
 | :--- | :--- | :--- | :--- |
-| **Portfolio Website** | [`portfolio-website/`](portfolio-website/) | Multi-page developer portfolio (`index`, `about`, `projects`, `contact`) aligned with `Astik_Resume.pdf`, featuring dark/light mode toggle, downloadable resume, project filtering, and interactive architecture node inspection. | _Add deployed URL_ |
+| **Portfolio Website** | [`portfolio-website/`](portfolio-website/) | Multi-page developer portfolio (`index`, `about`, `projects`, `contact`) aligned with `Astik_Resume.pdf`, featuring dark/light mode toggle, downloadable resume, project filtering, and interactive architecture node inspection. | [astik-s-portfolio.netlify.app](https://astik-s-portfolio.netlify.app) |
 | **Business Landing Page — Steam & Stone** | [`business-landing-page/`](business-landing-page/) | Editorial specialty coffee roastery & café landing page for **Steam & Stone** (Pune) with sticky nav, above-the-fold hero + real café photography, 6 offering cards, signature menu, roastery story & hours, testimonials, and a validated reservation form. | _Add deployed URL_ |
 | **CSS Challenge — Flexbox, Grid & Animations** | [`css-challenge/`](css-challenge/) | Focused CSS layout and animation showcase with responsive Flexbox card rows, CSS Grid dashboards & galleries (`repeat()`, `minmax()`, `span`), and subtle CSS animations (`transition`, `transform`, `@keyframes`). | _Add deployed URL_ |
 
